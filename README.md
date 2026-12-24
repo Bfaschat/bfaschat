@@ -1,81 +1,66 @@
-![MasterHead](https://imgs.search.brave.com/mT2PNe561Ko7Wdl56YqTzhYTTkrwe1-n_EO_1U10WPE/rs:fit:1200:840:1/g:ce/aHR0cHM6Ly9zdGF0/aWMxLm1ha2V1c2Vv/ZmltYWdlcy5jb20v/d29yZHByZXNzL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE4LzEx/L2Rhcmstd2FsbHBh/cGVycy5qcGc)
+<picture>
+  <source media="(max-width: 540px)" srcset="./assets/nameplate-mobile.svg">
+  <img src="./assets/profile-banner.svg" alt="Ningmua Bruno, web and mobile developer and UI/UX designer" width="100%">
+</picture>
 
-<h1 align="center">Hi 👋, I'm Ningmua Bruno</h1>
-<h3 align="center">Ningmua Bruno, a name that resonates with versatility, innovation, and an unquenchable thirst for knowledge. </h3>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=Bfaschat&label=Profile%20views&color=0e75b6&style=flat" alt="Bfaschat" /> <a href="https://github.com/Bfaschat"><img src="https://img.shields.io/github/stars/Bfaschat" alt="Stars Badge"/></a> </p>
+<p align="center"><img src="./assets/hello-world.gif" alt="Hello, world! Message sent; reply: Hey, Bruno!" width="720"></p>
 
+I’m **Ningmua Bruno** (@Bfaschat), founder of **Bfas237 Community**. I design interfaces and build the full stack behind them, from tools for developers to reading and revision apps for learners in Cameroon.
 
-<table align="center">
-<tr border="none">
-<td width="50%" align="left">
-  
-- 🌱 I’m currently learning **DJANGO** and **REACTJS**
-  
-- ⚡ Fun fact **Call me as Bfaschat**
-  
-- 🔭 Projects & Profile [Personal Portfolio](https://bfaschat.com/projects)
+[Portfolio](https://bfaschat.com/projects) · [GitHub projects](https://github.com/Bfaschat?tab=repositories) · [Get in touch](mailto:hello@bfas237blog.com)
 
-- 🌱 Looking forward to learn [Laravel](https://laravel.com/) in future.
-
-- 📫 How to reach me **bfaschats@gmail.com**
-
--  📫 Business chat **hello@bfas237blog.com**
-
-- Personal Blog [Bfas237blog.com](https://Bfas237blog.com/)
-
-- 📄 Best way to master the code is handle the [Error] efficiently.
-
-
-</td>
-<td width="50%" align="center">
-
-  <img align="center" alt="Coding" width="450" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e">
-
-  
-  </td>
-</tr>
-</table>
-
----
-
-<h3 align="center">My Statistics:</h3>
-<p align="center">
-<table align="center">
-<tr border="none">
-<td width="50%" align="center">
-  
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api?username=Bfaschat&theme=dark&show_icons=true&count_private=true" />
-  <br></br>
-  <img  title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Bfaschat&theme=dark&hide_border=false" /> 
-</td>
-<td width="50%" align="center">
-
-  <img  align="center"  src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Bfaschat&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10"/>
-  
-  </td>
-</tr>
-</table>
-
----
-
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="https://www.youtube.com/channel/Bfas237Forum" target="blank"><img align="center" src="https://static-00.iconduck.com/assets.00/youtube-icon-2048x2048-gedp2icy.png" alt="kaveendinethma1109" height="30" width="30" /></a>
-<a href="https://linkedin.com/in/Bfaschat" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="kaveendinethma" height="30" width="30" /></a>
-<a href="https://stackexchange.com/users/11972558/bfaschat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="kaveen-dinethma" height="30" width="30" /></a>
-<a href="https://fb.com/ningmuabruno" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="kaveen dinethma" height="30" width="30" /></a>
-<a href="https://www.instagram.com/Bfaschat/" target="blank"><img align="center" src="https://www.edigitalagency.com.au/wp-content/uploads/new-Instagram-icon-png-full-colour.png" alt="kavee_dineth" height="30" width="30" /></a>
+<p align="left">
+  <a href="https://github.com/Bfaschat"><img src="https://img.shields.io/github/followers/Bfaschat?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=FF704A" alt="GitHub followers"></a>
+  <a href="https://github.com/Bfaschat?tab=repositories"><img src="https://img.shields.io/github/stars/Bfaschat?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=FF704A" alt="GitHub stars"></a>
+  <img src="https://komarev.com/ghpvc/?username=Bfaschat&amp;label=Profile%20views&amp;color=FF704A&amp;style=flat-square" alt="Profile views">
 </p>
 
----
+## Developer projects
 
-<h3 align="center">Languages and Tools:</h3>
+<a href="https://github.com/Bfaschat/claude-model-router">
+  <picture>
+    <source media="(max-width: 540px)" srcset="./assets/router-mobile.svg">
+    <img src="./assets/router-study.svg" alt="Claude Model Router: choose Sonnet or Opus for a task" width="100%">
+  </picture>
+</a>
 
-[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,flutter,python,kotlin,java,laravel,php,bootstrap,firebase,go,typescript,html,nodejs,mongodb,expressjs,tailwindcss,postman,css,javascript&perline=18)](https://bfaschat.com)
+[**Claude Model Router**](https://github.com/Bfaschat/claude-model-router) is a skill for Claude Code. It sends routine implementation to Sonnet and harder design decisions to Opus, and selects how much reasoning each task needs.
 
----
+- [**React PDF and Next.js**](https://github.com/Bfaschat/React-PDF-and-Next.js) · An experiment in rendering PDFs in a React app. [Try the demo](https://react-pdf-and-next-js.vercel.app/).
+- [**APK Downloader**](https://github.com/Bfaschat/APK-Downloader) · An earlier project for downloading Android apps and games.
 
-<h3 align="center">Support:</h3>
-<p align="center">Coming Soon</p>
+## Built for learners
 
+**Exam preparation in Cameroon**<br>
+[**GCE Answers**](https://gceanswers.com/) brings past questions, revision notes and worked solutions together for GCE and TVEE candidates. [**Gaexa**](https://gceanswers.com/download) is its mobile companion for revision and community support. [View the GCE Answers showcase](https://github.com/Bfaschat/gce-answers-showcase).
 
+**First sounds and numbers**<br>
+In [**PiPa Phonics**](https://pipa-phonics.vercel.app/), children practise letter sounds, blend them into words and start reading. [**PiPa Maths**](https://pipa-maths.vercel.app/) gives young learners guided practice with counting and numbers.
+
+## Languages & tools
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,php,go,java,kotlin,dart,html,css,react,nextjs,vue,flutter,django,laravel,nodejs,express,tailwind,bootstrap,mongodb,firebase,aws,gcp,azure,postman,git,github,vercel,cloudflare&amp;perline=10&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,php,go,java,kotlin,dart,html,css,react,nextjs,vue,flutter,django,laravel,nodejs,express,tailwind,bootstrap,mongodb,firebase,aws,gcp,azure,postman,git,github,vercel,cloudflare&amp;perline=10&amp;theme=light" alt="TypeScript, JavaScript, Python, PHP, Go, Java, Kotlin, Dart, HTML, CSS, React, Next.js, Vue, Flutter, Django, Laravel, Node.js, Express, Tailwind CSS, Bootstrap, MongoDB, Firebase, AWS, Google Cloud, Azure, Postman, Git, GitHub, Vercel and Cloudflare" width="680">
+</picture>
+
+I use React and Next.js on the web and Flutter for mobile. I’m digging deeper into Django and React, with Laravel next on my list.
+
+## GitHub statistics
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Bfaschat&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;disable_animations=true&amp;title_color=f0f6fc&amp;text_color=f0f6fc&amp;icon_color=ffad93">
+  <img src="https://github-readme-stats.vercel.app/api?username=Bfaschat&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;disable_animations=true&amp;title_color=24292f&amp;text_color=24292f&amp;icon_color=a14120" alt="Ningmua Bruno's public GitHub statistics">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Bfaschat&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;disable_animations=true&amp;title_color=f0f6fc&amp;text_color=f0f6fc">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bfaschat&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;disable_animations=true&amp;title_color=24292f&amp;text_color=24292f" alt="Most-used languages in public repositories">
+</picture>
+
+[Public repositories](https://github.com/Bfaschat?tab=repositories) · [Starred repositories](https://github.com/Bfaschat?tab=stars) · [Contribution activity](https://github.com/Bfaschat#js-contribution-activity)
+
+## Elsewhere
+
+[Portfolio](https://bfaschat.com/projects) · [Blog](https://Bfas237blog.com/) · [LinkedIn](https://linkedin.com/in/Bfaschat) · [Stack Exchange](https://stackexchange.com/users/11972558/bfaschat) · [YouTube](https://www.youtube.com/channel/Bfas237Forum) · [Facebook](https://fb.com/ningmuabruno) · [Instagram](https://www.instagram.com/Bfaschat/)
+
+**Business:** [hello@bfas237blog.com](mailto:hello@bfas237blog.com) · **Personal:** [bfaschats@gmail.com](mailto:bfaschats@gmail.com)
