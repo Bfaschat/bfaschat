@@ -7,7 +7,7 @@
 
 <p align="center"><img src="./assets/hello-world.gif" alt="Hello, world! Message sent; reply: Hey, Bruno!" width="720"></p>
 
-<p align="center"><strong>Founder of Bfas237 Community.</strong> I design interfaces and build the full stack behind them, from developer tools to reading and revision apps for learners in Cameroon.</p>
+<p align="center"><strong>Wickedly prolific by nature.</strong> I design bold interfaces and build the full stack behind them, turning ambitious ideas into web and mobile products people can actually use.</p>
 
 <p align="center"><a href="https://bfaschat.com/projects">Portfolio</a> · <a href="https://github.com/Bfaschat?tab=repositories">GitHub projects</a> · <a href="mailto:hello@bfas237blog.com">Get in touch</a></p>
 
@@ -21,41 +21,41 @@
 
 <table width="100%">
   <tr>
-    <td align="center" valign="middle" width="100">
+    <td align="center" valign="middle" width="120">
       <a href="https://gceanswers.com/"><img src="assets/project-icons/gaexa.png" alt="GCE Answers and Gaexa logo" width="56" height="56"></a><br>
       <strong>GCE Answers</strong>
     </td>
-    <td align="left" valign="middle">
+    <td align="center" valign="middle">
       <p>Past questions, revision notes, worked solutions and a community for Cameroon GCE and TVEE candidates.</p>
       <p><a href="https://gceanswers.com/">Visit website</a><br><a href="https://github.com/Bfaschat/gce-answers-showcase">GitHub showcase</a></p>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="middle" width="100">
+    <td align="center" valign="middle" width="120">
       <a href="https://gceanswers.com/download"><img src="assets/project-icons/gaexa.png" alt="Gaexa app icon" width="56" height="56"></a><br>
       <strong>Gaexa</strong>
     </td>
-    <td align="left" valign="middle">
+    <td align="center" valign="middle">
       <p>The GCE Answers mobile study companion, with past papers, revision material and community support.</p>
       <p><a href="https://gceanswers.com/download">Get the Android app</a></p>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="middle" width="100">
+    <td align="center" valign="middle" width="120">
       <a href="https://pipa-phonics.vercel.app/"><img src="assets/project-icons/pipa-phonics.png" alt="PiPa Phonics app icon" width="56" height="56"></a><br>
       <strong>PiPa Phonics</strong>
     </td>
-    <td align="left" valign="middle">
+    <td align="center" valign="middle">
       <p>A free phonics and early reading app for practising English sounds, blending and reading.</p>
       <p><a href="https://pipa-phonics.vercel.app/">Explore PiPa Phonics</a></p>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="middle" width="100">
+    <td align="center" valign="middle" width="120">
       <a href="https://pipa-maths.vercel.app/"><img src="assets/project-icons/pipa-maths.png" alt="PiPa Maths app icon" width="56" height="56"></a><br>
       <strong>PiPa Maths</strong>
     </td>
-    <td align="left" valign="middle">
+    <td align="center" valign="middle">
       <p>Playful early maths for children aged 3–10, with guided activities and practice at their own pace.</p>
       <p><a href="https://pipa-maths.vercel.app/">Explore PiPa Maths</a></p>
     </td>
