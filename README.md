@@ -62,7 +62,17 @@
   </tr>
 </table>
 
-<h2 align="center">Latest open-source project</h2>
+<h2 align="center">Latest public projects</h2>
+
+<p align="center"><a href="https://github.com/Bfaschat/codex-model-router"><img src="https://raw.githubusercontent.com/Bfaschat/codex-model-router/main/assets/hero.png" alt="Codex Model Router: Route the work. Keep the context lean." width="100%"></a></p>
+
+<p align="center"><a href="https://github.com/Bfaschat/codex-model-router"><strong>Codex Model Router</strong></a> is a native Codex skill that routes work across eight specialist agent presets, with GPT-6.2 Sol and Astra, four reasoning levels, and concise task handoffs.</p>
+
+<p align="center">
+<a href="https://github.com/Bfaschat/codex-model-router/stargazers"><img src="https://img.shields.io/github/stars/Bfaschat/codex-model-router?style=flat-square&amp;logo=github&amp;color=7764c2" alt="Codex Model Router stars"></a>
+<a href="https://github.com/Bfaschat/codex-model-router/pulls"><img src="https://img.shields.io/github/issues-pr/Bfaschat/codex-model-router?style=flat-square&amp;logo=github&amp;color=7764c2&amp;label=open%20PRs" alt="Open pull requests"></a>
+<a href="https://github.com/Bfaschat/codex-model-router/graphs/contributors"><img src="https://img.shields.io/github/contributors/Bfaschat/codex-model-router?style=flat-square&amp;logo=github&amp;color=7764c2" alt="Contributors"></a>
+</p>
 
 <p align="center"><a href="https://github.com/Bfaschat/claude-model-router"><img src="https://raw.githubusercontent.com/Bfaschat/claude-model-router/main/assets/hero.svg" alt="Claude Model Router: Make every token count" width="100%"></a></p>
 
@@ -88,7 +98,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg">
-  <img src="./assets/tech-stack-light.svg" alt="TypeScript, JavaScript, Python, PHP, Rust, Java, Kotlin, Dart, HTML, CSS, React, Next.js, Vue, Flutter, Django, Laravel, Node.js, Express, Tailwind CSS, Vite, MongoDB, Firebase, Supabase, AWS, Google Cloud, Azure, Postman, Git, GitHub, Cloudflare, TanStack, Batch" width="680">
+  <img src="./assets/tech-stack-light.svg" alt="TypeScript, JavaScript, Python, PHP, Rust, Java, Kotlin, Dart, HTML, CSS, React, Next.js, Vue, Flutter, Django, Laravel, Node.js, Express, Tailwind CSS, Vite, MongoDB, Firebase, Supabase, AWS, Google Cloud, Azure, Postman, Git, GitHub, Cloudflare, TanStack, Batch" width="540">
 </picture>
 </p>
 
@@ -112,13 +122,13 @@
 <h2 align="center">Connect with me</h2>
 
 <p align="center">
-  <a href="https://bfaschat.com/projects" title="Portfolio"><img src="assets/social-icons/portfolio.svg" alt="Portfolio" width="50" height="50"></a>
-  <a href="https://Bfas237blog.com/" title="Blog"><img src="assets/social-icons/blog.svg" alt="Blog" width="50" height="50"></a>
-  <a href="https://linkedin.com/in/Bfaschat" title="LinkedIn"><img src="assets/social-icons/linkedin.svg" alt="LinkedIn" width="50" height="50"></a>
-  <a href="https://stackexchange.com/users/11972558/bfaschat" title="Stack Exchange"><img src="assets/social-icons/stackexchange.svg" alt="Stack Exchange" width="50" height="50"></a>
-  <a href="https://www.youtube.com/channel/Bfas237Forum" title="YouTube"><img src="assets/social-icons/youtube.svg" alt="YouTube" width="50" height="50"></a>
-  <a href="https://fb.com/ningmuabruno" title="Facebook"><img src="assets/social-icons/facebook.svg" alt="Facebook" width="50" height="50"></a>
-  <a href="https://www.instagram.com/Bfaschat/" title="Instagram"><img src="assets/social-icons/instagram.svg" alt="Instagram" width="50" height="50"></a>
+  <a href="https://bfaschat.com/projects" title="Portfolio"><img src="assets/social-icons/portfolio.svg" alt="Portfolio" width="40" height="40"></a>
+  <a href="https://Bfas237blog.com/" title="Blog"><img src="assets/social-icons/blog.svg" alt="Blog" width="40" height="40"></a>
+  <a href="https://linkedin.com/in/Bfaschat" title="LinkedIn"><img src="assets/social-icons/linkedin.svg" alt="LinkedIn" width="40" height="40"></a>
+  <a href="https://stackexchange.com/users/11972558/bfaschat" title="Stack Exchange"><img src="assets/social-icons/stackexchange.svg" alt="Stack Exchange" width="40" height="40"></a>
+  <a href="https://www.youtube.com/channel/Bfas237Forum" title="YouTube"><img src="assets/social-icons/youtube.svg" alt="YouTube" width="40" height="40"></a>
+  <a href="https://fb.com/ningmuabruno" title="Facebook"><img src="assets/social-icons/facebook.svg" alt="Facebook" width="40" height="40"></a>
+  <a href="https://www.instagram.com/Bfaschat/" title="Instagram"><img src="assets/social-icons/instagram.svg" alt="Instagram" width="40" height="40"></a>
 </p>
 
 <p align="center"><strong>Business:</strong> <a href="mailto:hello@bfas237blog.com">hello@bfas237blog.com</a> · <strong>Personal:</strong> <a href="mailto:bfaschats@gmail.com">bfaschats@gmail.com</a></p>
